@@ -1,12 +1,12 @@
-# Current Focus
+# Hi, I'm Juan 👋
 
-I'm a junior QA professional based in Montreal, with a background in full-stack web development, currently focused on test automation. I build end-to-end automation suites, validate APIs, and enforce code-quality guardrails through modern linting and pre-commit hooks — and I'm working toward my ISTQB Foundation Level certification.
+I'm a **Full Stack Developer** in Montreal building modern web apps with **React, Next.js, Node.js and Python**. I work in an AI-assisted workflow with tools like Claude, and my testing background helps me ship code that is reliable and easy to maintain.
 
 ## What I'm Working On
 
-- **Test Framework Architecture:** Building and scaling reliable E2E regression test suites using Playwright (TypeScript), Cypress, and Selenium.
-- **API Testing & Validation:** Engineering robust backend test layers using pytest for FastAPI/Django REST endpoints, focusing on schema validation and edge-case testing.
-- **CI/CD & Code Quality:** Integrating automated checks into project workflows using modern tools like Ruff, Biome, and Lefthook to guarantee stable, regression-free deployments.
+- **Full Stack Development at mandate:** Shipping features end to end with TypeScript, React, Next.js, Prisma and PostgreSQL.
+- **AI-Assisted Development:** Using Claude day to day to plan, build and refactor, following clear AI governance practices.
+- **New Portfolio Projects:** Rebuilding my projects as full web apps with Next.js, TypeScript and FastAPI.
 
 ## Tech Stack & Tooling
 
@@ -16,27 +16,34 @@ I'm a junior QA professional based in Montreal, with a background in full-stack 
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E)
 ![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54)
 
-**Test Automation:**
-
-![Playwright](https://img.shields.io/badge/Playwright-%232EAD33.svg?style=flat&logo=playwright&logoColor=white)
-![Cypress](https://img.shields.io/badge/-Cypress-%2317202C?style=flat&logo=cypress&logoColor=white)
-![Selenium](https://img.shields.io/badge/-Selenium-%2343B02A?style=flat&logo=selenium&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
-
-**Code Quality & CI/CD:**
-
-![Lefthook](https://img.shields.io/badge/Lefthook-%233F51B5.svg?style=flat)
-![Ruff](https://img.shields.io/badge/Ruff-%23D7FF00.svg?style=flat&logoColor=black)
-![Biome](https://img.shields.io/badge/Biome-%2360A5FA.svg?style=flat)
-[![uv](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/uv/main/assets/badge/v0.json)](https://github.com/astral-sh/uv)
-![Bun](https://img.shields.io/badge/Bun-%23000000.svg?style=flat&logo=bun&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat&logo=github&logoColor=white)
-
-**Application Frameworks & Databases:**
+**Frameworks & Databases:**
 
 ![Next.js](https://img.shields.io/badge/Next.js-ffffff?style=flat&logo=nextdotjs&logoColor=black)
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB)
+![Node.js](https://img.shields.io/badge/node.js-6DA55F?style=flat&logo=node.js&logoColor=white)
 ![NestJS](https://img.shields.io/badge/NestJS-%23E0234E.svg?style=flat&logo=nestjs&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat&logo=fastapi)
 ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=flat&logo=django&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=flat&logo=Prisma&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/postgres-%23316192.svg?style=flat&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat&logo=mysql&logoColor=white)
+
+**AI & Tooling:**
+
+![Claude](https://img.shields.io/badge/Claude-D97757?style=flat&logo=claude&logoColor=white)
+![Linear](https://img.shields.io/badge/Linear-5E6AD2?style=flat&logo=linear&logoColor=white)
+![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat&logo=github&logoColor=white)
+![Bun](https://img.shields.io/badge/Bun-%23000000.svg?style=flat&logo=bun&logoColor=white)
+[![uv](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/uv/main/assets/badge/v0.json)](https://github.com/astral-sh/uv)
+
+**Testing & Code Quality:**
+
+![Playwright](https://img.shields.io/badge/Playwright-%232EAD33.svg?style=flat&logo=playwright&logoColor=white)
+![Lefthook](https://img.shields.io/badge/Lefthook-%233F51B5.svg?style=flat)
+![Biome](https://img.shields.io/badge/Biome-%2360A5FA.svg?style=flat)
+![Ruff](https://img.shields.io/badge/Ruff-%23D7FF00.svg?style=flat&logoColor=black)
+
+## Find Me
+
+- 🌐 Portfolio: [acostajs.github.io](https://acostajs.github.io)
+- 💼 LinkedIn: [juan-acosta-p](https://www.linkedin.com/in/juan-acosta-p/)
