@@ -30,25 +30,7 @@ I build modern web apps end to end with **React, Next.js, Node.js and Python**, 
 
 ### Stack
 
-<img src="https://img.shields.io/badge/TypeScript-FF5A1F?style=flat-square&logo=typescript&logoColor=111111" alt="TypeScript" />
-<img src="https://img.shields.io/badge/React-FF5A1F?style=flat-square&logo=react&logoColor=111111" alt="React" />
-<img src="https://img.shields.io/badge/Next.js-FF5A1F?style=flat-square&logo=nextdotjs&logoColor=111111" alt="Next.js" />
-<img src="https://img.shields.io/badge/PostgreSQL-FF5A1F?style=flat-square&logo=postgresql&logoColor=111111" alt="PostgreSQL" />
-<img src="https://img.shields.io/badge/Claude-FF5A1F?style=flat-square&logo=claude&logoColor=111111" alt="Claude" />
-<img src="https://img.shields.io/badge/JavaScript-3d444d?style=flat-square&logo=javascript&logoColor=FF5A1F" alt="JavaScript" />
-<img src="https://img.shields.io/badge/Python-3d444d?style=flat-square&logo=python&logoColor=FF5A1F" alt="Python" />
-<img src="https://img.shields.io/badge/Node.js-3d444d?style=flat-square&logo=nodedotjs&logoColor=FF5A1F" alt="Node.js" />
-<img src="https://img.shields.io/badge/NestJS-3d444d?style=flat-square&logo=nestjs&logoColor=FF5A1F" alt="NestJS" />
-<img src="https://img.shields.io/badge/FastAPI-3d444d?style=flat-square&logo=fastapi&logoColor=FF5A1F" alt="FastAPI" />
-<img src="https://img.shields.io/badge/Django-3d444d?style=flat-square&logo=django&logoColor=FF5A1F" alt="Django" />
-<img src="https://img.shields.io/badge/Prisma-3d444d?style=flat-square&logo=prisma&logoColor=FF5A1F" alt="Prisma" />
-<img src="https://img.shields.io/badge/MySQL-3d444d?style=flat-square&logo=mysql&logoColor=FF5A1F" alt="MySQL" />
-<img src="https://img.shields.io/badge/Linear-3d444d?style=flat-square&logo=linear&logoColor=FF5A1F" alt="Linear" />
-<img src="https://img.shields.io/badge/Bun-3d444d?style=flat-square&logo=bun&logoColor=FF5A1F" alt="Bun" />
-<img src="https://img.shields.io/badge/uv-3d444d?style=flat-square&logo=uv&logoColor=FF5A1F" alt="uv" />
-<img src="https://img.shields.io/badge/Playwright-3d444d?style=flat-square" alt="Playwright" />
-<img src="https://img.shields.io/badge/Biome-3d444d?style=flat-square&logo=biome&logoColor=FF5A1F" alt="Biome" />
-<img src="https://img.shields.io/badge/Ruff-3d444d?style=flat-square&logo=ruff&logoColor=FF5A1F" alt="Ruff" />
+![TypeScript](https://img.shields.io/badge/TypeScript-FF5A1F?style=flat-square&logo=typescript&logoColor=111111) ![React](https://img.shields.io/badge/React-FF5A1F?style=flat-square&logo=react&logoColor=111111) ![Next.js](https://img.shields.io/badge/Next.js-FF5A1F?style=flat-square&logo=nextdotjs&logoColor=111111) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-FF5A1F?style=flat-square&logo=postgresql&logoColor=111111) ![Claude](https://img.shields.io/badge/Claude-FF5A1F?style=flat-square&logo=claude&logoColor=111111) ![JavaScript](https://img.shields.io/badge/JavaScript-3d444d?style=flat-square&logo=javascript&logoColor=FF5A1F) ![Python](https://img.shields.io/badge/Python-3d444d?style=flat-square&logo=python&logoColor=FF5A1F) ![Node.js](https://img.shields.io/badge/Node.js-3d444d?style=flat-square&logo=nodedotjs&logoColor=FF5A1F) ![NestJS](https://img.shields.io/badge/NestJS-3d444d?style=flat-square&logo=nestjs&logoColor=FF5A1F) ![FastAPI](https://img.shields.io/badge/FastAPI-3d444d?style=flat-square&logo=fastapi&logoColor=FF5A1F) ![Django](https://img.shields.io/badge/Django-3d444d?style=flat-square&logo=django&logoColor=FF5A1F) ![Prisma](https://img.shields.io/badge/Prisma-3d444d?style=flat-square&logo=prisma&logoColor=FF5A1F) ![MySQL](https://img.shields.io/badge/MySQL-3d444d?style=flat-square&logo=mysql&logoColor=FF5A1F) ![Linear](https://img.shields.io/badge/Linear-3d444d?style=flat-square&logo=linear&logoColor=FF5A1F) ![Bun](https://img.shields.io/badge/Bun-3d444d?style=flat-square&logo=bun&logoColor=FF5A1F) ![uv](https://img.shields.io/badge/uv-3d444d?style=flat-square&logo=uv&logoColor=FF5A1F) ![Playwright](https://img.shields.io/badge/Playwright-3d444d?style=flat-square) ![Biome](https://img.shields.io/badge/Biome-3d444d?style=flat-square&logo=biome&logoColor=FF5A1F) ![Ruff](https://img.shields.io/badge/Ruff-3d444d?style=flat-square&logo=ruff&logoColor=FF5A1F)
 
 ### Let’s build something.
 
