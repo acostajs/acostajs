@@ -1,24 +1,55 @@
-<!-- Visuals are generated SVGs that match the portfolio's Bold Editorial design: https://acostajs.github.io -->
+<!-- Visuals follow the portfolio's Bold Editorial design: https://acostajs.github.io -->
 
 <a href="https://acostajs.github.io">
-  <img src="./assets/readme/hero.svg" width="100%" alt="Juan Acosta, Full Stack Developer in Montréal. Now building at mandate. I build modern web apps end to end with React, Next.js, Node.js and Python, in an AI-assisted workflow with tests and CI built in." />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/readme/banner-dark.svg" />
+    <img src="./assets/readme/banner-light.svg" width="100%" alt="Juan Acosta, Full Stack Developer in Montréal. Open to full stack roles." />
+  </picture>
 </a>
 
-<img src="./assets/readme/work.svg" width="100%" alt="Selected work" />
+<img src="./assets/readme/band.svg" width="100%" alt="TypeScript, React, Next.js, Node.js, Prisma, PostgreSQL, FastAPI, Claude" />
 
-<p>
-<a href="https://acostajs.github.io/pages/ceramic-shop.html"><img src="./assets/readme/card-ceramic-shop.svg" width="33%" alt="Ceramic Shop, an e-commerce app with Next.js, TypeScript and Prisma" /></a><a href="https://acostajs.github.io/pages/keyboard-collective.html"><img src="./assets/readme/card-keyboard-collective.svg" width="33%" alt="Keyboard Collective, a community app with React, FastAPI and AI picks" /></a><a href="https://acostajs.github.io/pages/menu-planner.html"><img src="./assets/readme/card-menu-planner.svg" width="33%" alt="Menu Planner, a SaaS dashboard with Next.js, FastAPI and PostgreSQL" /></a>
-</p>
+I build modern web apps end to end with **React, Next.js, Node.js and Python**, in an AI-assisted workflow with tests and CI built in. Right now I'm a full stack developer at **mandate**.
 
-<img src="./assets/readme/about.svg" width="100%" alt="How I work. A: End to end. From UI to API to database, every feature works as a whole. B: AI-assisted. I build with Claude and review every change myself. C: Quality built in. Tests, linting and CI hooks in every project." />
+### Selected work
 
-<img src="./assets/readme/now.svg" width="100%" alt="Right now. Full stack at mandate: shipping features end to end with TypeScript, React, Next.js, Prisma and PostgreSQL. AI-assisted, daily: planning, building and refactoring with Claude. New projects: rebuilding my portfolio projects as full web apps with Next.js, TypeScript and FastAPI." />
+<table>
+  <tr>
+    <td width="200"><a href="https://acostajs.github.io/pages/ceramic-shop.html"><img src="./assets/readme/ceramic-shop.jpg" width="180" alt="Ceramic Shop screenshot" /></a></td>
+    <td><sub>01 — E-COMMERCE</sub><br /><a href="https://acostajs.github.io/pages/ceramic-shop.html"><b>Ceramic Shop</b></a><br />Next.js, TypeScript, Prisma</td>
+  </tr>
+  <tr>
+    <td width="200"><a href="https://acostajs.github.io/pages/keyboard-collective.html"><img src="./assets/readme/keyboard-collective.jpg" width="180" alt="Keyboard Collective screenshot" /></a></td>
+    <td><sub>02 — COMMUNITY APP</sub><br /><a href="https://acostajs.github.io/pages/keyboard-collective.html"><b>Keyboard Collective</b></a><br />React, FastAPI, AI picks</td>
+  </tr>
+  <tr>
+    <td width="200"><a href="https://acostajs.github.io/pages/menu-planner.html"><img src="./assets/readme/menu-planner.jpg" width="180" alt="Menu Planner screenshot" /></a></td>
+    <td><sub>03 — SAAS DASHBOARD</sub><br /><a href="https://acostajs.github.io/pages/menu-planner.html"><b>Menu Planner</b></a><br />Next.js, FastAPI, PostgreSQL</td>
+  </tr>
+</table>
 
-<img src="./assets/readme/stack.svg" width="100%" alt="Tech stack. Languages: TypeScript, JavaScript, Python. Frameworks: Next.js, React, Node.js, NestJS, FastAPI, Django. Data: Prisma, PostgreSQL, MySQL. AI and tooling: Claude, Linear, GitHub, Bun, uv. Quality: Playwright, Lefthook, Biome, Ruff." />
+### Stack
 
-<img src="./assets/readme/contact.svg" width="100%" alt="Let's build something. Open to full stack roles, Montréal or remote, in English or French." />
+<img src="https://img.shields.io/badge/TypeScript-FF5A1F?style=flat-square&logo=typescript&logoColor=111111" alt="TypeScript" />
+<img src="https://img.shields.io/badge/React-FF5A1F?style=flat-square&logo=react&logoColor=111111" alt="React" />
+<img src="https://img.shields.io/badge/Next.js-FF5A1F?style=flat-square&logo=nextdotjs&logoColor=111111" alt="Next.js" />
+<img src="https://img.shields.io/badge/PostgreSQL-FF5A1F?style=flat-square&logo=postgresql&logoColor=111111" alt="PostgreSQL" />
+<img src="https://img.shields.io/badge/Claude-FF5A1F?style=flat-square&logo=claude&logoColor=111111" alt="Claude" />
+<img src="https://img.shields.io/badge/JavaScript-3d444d?style=flat-square&logo=javascript&logoColor=FF5A1F" alt="JavaScript" />
+<img src="https://img.shields.io/badge/Python-3d444d?style=flat-square&logo=python&logoColor=FF5A1F" alt="Python" />
+<img src="https://img.shields.io/badge/Node.js-3d444d?style=flat-square&logo=nodedotjs&logoColor=FF5A1F" alt="Node.js" />
+<img src="https://img.shields.io/badge/NestJS-3d444d?style=flat-square&logo=nestjs&logoColor=FF5A1F" alt="NestJS" />
+<img src="https://img.shields.io/badge/FastAPI-3d444d?style=flat-square&logo=fastapi&logoColor=FF5A1F" alt="FastAPI" />
+<img src="https://img.shields.io/badge/Django-3d444d?style=flat-square&logo=django&logoColor=FF5A1F" alt="Django" />
+<img src="https://img.shields.io/badge/Prisma-3d444d?style=flat-square&logo=prisma&logoColor=FF5A1F" alt="Prisma" />
+<img src="https://img.shields.io/badge/MySQL-3d444d?style=flat-square&logo=mysql&logoColor=FF5A1F" alt="MySQL" />
+<img src="https://img.shields.io/badge/Linear-3d444d?style=flat-square&logo=linear&logoColor=FF5A1F" alt="Linear" />
+<img src="https://img.shields.io/badge/Bun-3d444d?style=flat-square&logo=bun&logoColor=FF5A1F" alt="Bun" />
+<img src="https://img.shields.io/badge/uv-3d444d?style=flat-square&logo=uv&logoColor=FF5A1F" alt="uv" />
+<img src="https://img.shields.io/badge/Playwright-3d444d?style=flat-square" alt="Playwright" />
+<img src="https://img.shields.io/badge/Biome-3d444d?style=flat-square&logo=biome&logoColor=FF5A1F" alt="Biome" />
+<img src="https://img.shields.io/badge/Ruff-3d444d?style=flat-square&logo=ruff&logoColor=FF5A1F" alt="Ruff" />
 
-<p>
-<a href="https://acostajs.github.io"><img src="./assets/readme/pill-portfolio.svg" height="56" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/juan-acosta-p/"><img src="./assets/readme/pill-linkedin.svg" height="56" alt="LinkedIn" /></a>
-</p>
+### Let’s build something.
+
+[Portfolio](https://acostajs.github.io) · [LinkedIn](https://www.linkedin.com/in/juan-acosta-p/) · Open to full stack roles, Montréal or remote, EN/FR.
