@@ -1,49 +1,24 @@
-# Hi, I'm Juan 👋
+<!-- Visuals are generated SVGs that match the portfolio's Bold Editorial design: https://acostajs.github.io -->
 
-I'm a **Full Stack Developer** in Montreal building modern web apps with **React, Next.js, Node.js and Python**. I work in an AI-assisted workflow with tools like Claude, and my testing background helps me ship code that is reliable and easy to maintain.
+<a href="https://acostajs.github.io">
+  <img src="./assets/readme/hero.svg" width="100%" alt="Juan Acosta, Full Stack Developer in Montréal. Now building at mandate. I build modern web apps end to end with React, Next.js, Node.js and Python, in an AI-assisted workflow with tests and CI built in." />
+</a>
 
-## What I'm Working On
+<img src="./assets/readme/work.svg" width="100%" alt="Selected work" />
 
-- **Full Stack Development at mandate:** Shipping features end to end with TypeScript, React, Next.js, Prisma and PostgreSQL.
-- **AI-Assisted Development:** Using Claude day to day to plan, build and refactor, following clear AI governance practices.
-- **New Portfolio Projects:** Rebuilding my projects as full web apps with Next.js, TypeScript and FastAPI.
+<p>
+<a href="https://acostajs.github.io/pages/ceramic-shop.html"><img src="./assets/readme/card-ceramic-shop.svg" width="33%" alt="Ceramic Shop, an e-commerce app with Next.js, TypeScript and Prisma" /></a><a href="https://acostajs.github.io/pages/keyboard-collective.html"><img src="./assets/readme/card-keyboard-collective.svg" width="33%" alt="Keyboard Collective, a community app with React, FastAPI and AI picks" /></a><a href="https://acostajs.github.io/pages/menu-planner.html"><img src="./assets/readme/card-menu-planner.svg" width="33%" alt="Menu Planner, a SaaS dashboard with Next.js, FastAPI and PostgreSQL" /></a>
+</p>
 
-## Tech Stack & Tooling
+<img src="./assets/readme/about.svg" width="100%" alt="How I work. A: End to end. From UI to API to database, every feature works as a whole. B: AI-assisted. I build with Claude and review every change myself. C: Quality built in. Tests, linting and CI hooks in every project." />
 
-**Languages:**
+<img src="./assets/readme/now.svg" width="100%" alt="Right now. Full stack at mandate: shipping features end to end with TypeScript, React, Next.js, Prisma and PostgreSQL. AI-assisted, daily: planning, building and refactoring with Claude. New projects: rebuilding my portfolio projects as full web apps with Next.js, TypeScript and FastAPI." />
 
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=flat&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E)
-![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54)
+<img src="./assets/readme/stack.svg" width="100%" alt="Tech stack. Languages: TypeScript, JavaScript, Python. Frameworks: Next.js, React, Node.js, NestJS, FastAPI, Django. Data: Prisma, PostgreSQL, MySQL. AI and tooling: Claude, Linear, GitHub, Bun, uv. Quality: Playwright, Lefthook, Biome, Ruff." />
 
-**Frameworks & Databases:**
+<img src="./assets/readme/contact.svg" width="100%" alt="Let's build something. Open to full stack roles, Montréal or remote, in English or French." />
 
-![Next.js](https://img.shields.io/badge/Next.js-ffffff?style=flat&logo=nextdotjs&logoColor=black)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB)
-![Node.js](https://img.shields.io/badge/node.js-6DA55F?style=flat&logo=node.js&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-%23E0234E.svg?style=flat&logo=nestjs&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat&logo=fastapi)
-![Django](https://img.shields.io/badge/django-%23092E20.svg?style=flat&logo=django&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=flat&logo=Prisma&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/postgres-%23316192.svg?style=flat&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat&logo=mysql&logoColor=white)
-
-**AI & Tooling:**
-
-![Claude](https://img.shields.io/badge/Claude-D97757?style=flat&logo=claude&logoColor=white)
-![Linear](https://img.shields.io/badge/Linear-5E6AD2?style=flat&logo=linear&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat&logo=github&logoColor=white)
-![Bun](https://img.shields.io/badge/Bun-%23000000.svg?style=flat&logo=bun&logoColor=white)
-[![uv](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/uv/main/assets/badge/v0.json)](https://github.com/astral-sh/uv)
-
-**Testing & Code Quality:**
-
-![Playwright](https://img.shields.io/badge/Playwright-%232EAD33.svg?style=flat&logo=playwright&logoColor=white)
-![Lefthook](https://img.shields.io/badge/Lefthook-%233F51B5.svg?style=flat)
-![Biome](https://img.shields.io/badge/Biome-%2360A5FA.svg?style=flat)
-![Ruff](https://img.shields.io/badge/Ruff-%23D7FF00.svg?style=flat&logoColor=black)
-
-## Find Me
-
-- 🌐 Portfolio: [acostajs.github.io](https://acostajs.github.io)
-- 💼 LinkedIn: [juan-acosta-p](https://www.linkedin.com/in/juan-acosta-p/)
+<p>
+<a href="https://acostajs.github.io"><img src="./assets/readme/pill-portfolio.svg" height="56" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/juan-acosta-p/"><img src="./assets/readme/pill-linkedin.svg" height="56" alt="LinkedIn" /></a>
+</p>
