@@ -15,16 +15,16 @@ I build modern web apps end to end with **React, Next.js, Node.js and Python**, 
 
 <table>
   <tr>
-    <td width="200"><a href="https://acostajs.github.io/pages/ceramic-shop.html"><img src="./assets/readme/ceramic-shop.jpg" width="180" alt="Ceramic Shop screenshot" /></a></td>
-    <td><sub>01 — E-COMMERCE</sub><br /><a href="https://acostajs.github.io/pages/ceramic-shop.html"><b>Ceramic Shop</b></a><br />Next.js, TypeScript, Prisma</td>
+    <td width="200"><a href="https://acostajs.github.io/pages/barro-studio.html"><img src="./assets/readme/barro-studio.jpg" width="180" alt="Barro Studio screenshot" /></a></td>
+    <td><sub>01 — E-COMMERCE</sub><br /><a href="https://acostajs.github.io/pages/barro-studio.html"><b>Barro Studio</b></a><br />Django, Python, PostgreSQL, Stripe</td>
   </tr>
   <tr>
-    <td width="200"><a href="https://acostajs.github.io/pages/keyboard-collective.html"><img src="./assets/readme/keyboard-collective.jpg" width="180" alt="Keyboard Collective screenshot" /></a></td>
-    <td><sub>02 — COMMUNITY APP</sub><br /><a href="https://acostajs.github.io/pages/keyboard-collective.html"><b>Keyboard Collective</b></a><br />React, FastAPI, AI picks</td>
+    <td width="200"><a href="https://acostajs.github.io/pages/custom-keyboard-collective.html"><img src="./assets/readme/custom-keyboard-collective.jpg" width="180" alt="Custom Keyboard Collective screenshot" /></a></td>
+    <td><sub>02 — SOCIAL NETWORK</sub><br /><a href="https://acostajs.github.io/pages/custom-keyboard-collective.html"><b>Custom Keyboard Collective</b></a><br />Django, Python, Stripe · social network next</td>
   </tr>
   <tr>
-    <td width="200"><a href="https://acostajs.github.io/pages/menu-planner.html"><img src="./assets/readme/menu-planner.jpg" width="180" alt="Menu Planner screenshot" /></a></td>
-    <td><sub>03 — SAAS DASHBOARD</sub><br /><a href="https://acostajs.github.io/pages/menu-planner.html"><b>Menu Planner</b></a><br />Next.js, FastAPI, PostgreSQL</td>
+    <td width="200"><a href="https://acostajs.github.io/pages/mise-en-place.html"><img src="./assets/readme/mise-en-place.jpg" width="180" alt="Mise en Place screenshot" /></a></td>
+    <td><sub>03 — SAAS</sub><br /><a href="https://acostajs.github.io/pages/mise-en-place.html"><b>Mise en Place</b></a><br />FastAPI, React, Next.js · coming soon</td>
   </tr>
 </table>
 
